@@ -1,0 +1,1 @@
+An AltExpression in KernelF Can't be seen as nested if expressions. This is an example of desugaring, where higher level language constructs are reduced to lower level ones. The AltExpression will come with its own type checking, so no error message has to be propagated back. However, the generated model must be fed into the interpreter and the Java generator.
